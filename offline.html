@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مفيش اتصال · وكالة صيام</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0e2440">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  :root{
+    --navy:#0e2440; --navy-deep:#091829; --gold:#c1934e; --gold-light:#e0c184;
+    --paper:#f7f5f1; --muted:#b9c4d1;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:28px;
+    background:
+      radial-gradient(120% 90% at 50% 0%, #16324f 0%, var(--navy) 45%, var(--navy-deep) 100%);
+    color:var(--paper);
+    font-family:'Cairo','Segoe UI',Tahoma,Arial,sans-serif;
+    line-height:1.8;
+    text-align:center;
+  }
+  .card{
+    width:100%;
+    max-width:420px;
+    background:rgba(255,255,255,.045);
+    border:1px solid rgba(224,193,132,.28);
+    border-radius:22px;
+    padding:34px 24px 28px;
+    box-shadow:0 24px 60px rgba(0,0,0,.28);
+  }
+  .logo{
+    width:96px;height:96px;
+    border-radius:22px;
+    margin:0 auto 18px;
+    display:block;
+    background:var(--paper);
+  }
+  h1{
+    margin:0 0 10px;
+    font-size:clamp(22px,6vw,27px);
+    font-weight:800;
+    letter-spacing:-.2px;
+  }
+  p{
+    margin:0 0 22px;
+    color:var(--muted);
+    font-size:15px;
+  }
+  .gold{color:var(--gold-light)}
+  button{
+    display:inline-block;
+    width:100%;
+    padding:14px 18px;
+    border:0;
+    border-radius:14px;
+    background:linear-gradient(180deg,var(--gold-light),var(--gold));
+    color:#20180a;
+    font-family:inherit;
+    font-size:16px;
+    font-weight:800;
+    cursor:pointer;
+  }
+  button:active{transform:translateY(1px)}
+  .links{
+    display:flex;
+    gap:10px;
+    margin-top:12px;
+  }
+  .links a{
+    flex:1;
+    padding:12px 10px;
+    border:1px solid rgba(255,255,255,.16);
+    border-radius:14px;
+    color:var(--paper);
+    text-decoration:none;
+    font-size:14px;
+    font-weight:600;
+  }
+  .links a:active{background:rgba(255,255,255,.08)}
+  .foot{
+    margin:20px 0 0;
+    font-size:12px;
+    color:rgba(185,196,209,.7);
+  }
+</style>
+</head>
+<body>
+  <main class="card">
+    <img class="logo" src="icon-192.png" alt="وكالة صيام" width="96" height="96">
+    <h1>مفيش اتصال بالإنترنت</h1>
+    <p>اتأكد من الشبكة وجرب تاني. لو النت شغال والرسالة دي لسه ظاهرة، اقفل التطبيق وافتحه من جديد.</p>
+    <button type="button" onclick="location.reload()">جرب تاني</button>
+    <div class="links">
+      <a href="https://wa.me/201066328154" rel="noopener">واتساب</a>
+      <a href="tel:+201066328154">اتصل بينا</a>
+    </div>
+    <p class="foot">وكالة صيام · <span class="gold">تسويق، ومبيعات، وتدريب فرق، وأنظمة تشغيل</span></p>
+  </main>
+</body>
+</html>

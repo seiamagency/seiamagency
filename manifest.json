@@ -1,0 +1,37 @@
+{
+  "id": "/seiamagency/",
+  "name": "صيام إيجنسي",
+  "short_name": "صيام إيجنسي",
+  "description": "وكالة صيام: تسويق ومبيعات وتدريب فرق وأنظمة تشغيل. خطة مكتوبة، تنفيذ مع فريقك، ومتابعة بأرقام واضحة. خدمات، دورات تدريب، وباكدج 50 ملف إكسل لإدارة المصنع.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/seiamagency/",
+  "scope": "/seiamagency/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#0e2440",
+  "theme_color": "#0e2440",
+  "categories": ["business", "productivity", "education"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
