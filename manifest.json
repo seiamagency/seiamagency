@@ -8,11 +8,18 @@
   "start_url": "/seiamagency/",
   "scope": "/seiamagency/",
   "display": "standalone",
-  "display_override": ["standalone", "minimal-ui"],
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
   "orientation": "portrait-primary",
   "background_color": "#0e2440",
   "theme_color": "#0e2440",
-  "categories": ["business", "productivity", "education"],
+  "categories": [
+    "business",
+    "productivity",
+    "education"
+  ],
   "prefer_related_applications": false,
   "icons": [
     {
@@ -32,6 +39,22 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshots/home.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "الصفحة الرئيسية: خدمات التسويق والمبيعات وتدريب الفرق"
+    },
+    {
+      "src": "screenshots/store.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "المتجر: باكدج 50 ملف إكسل لإدارة المصنع"
     }
   ]
 }
