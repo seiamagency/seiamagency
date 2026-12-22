@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تحميل ملفات إدارة المصنع · وكالة صيام</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="index.html">
+        <img src="img-836dfc4e91.png" alt="شعار وكالة صيام">
+        <span class="brand-text"><strong>وكالة صيام</strong><span>SEIAM AGENCY</span></span>
+      </a>
+      <nav class="nav" aria-label="أقسام الموقع">
+        <a href="index.html">الرئيسية</a>
+        <a href="store.html">المتجر</a>
+        <a href="index.html#contact">تواصل</a>
+      </nav>
+    </div>
+  </div>
+</header>
+<main>
+<section class="section section--navy" style="min-height:76vh">
+  <div class="wrap" style="max-width:620px">
+    <span class="eyebrow">تحميل الملفات</span>
+    <h2>ادخل كلمة السر اللي وصلتك على واتساب</h2>
+    <p class="lead" style="margin-top:12px;color:#b9c4d1">كلمة السر بتوصلك بعد ما نتأكد من التحويل. اكتبها هنا، ويظهرلك زرار التحميل.</p>
+    <form id="gate" style="margin-top:26px" autocomplete="off">
+      <label for="code" style="display:block;font-weight:700;font-size:.9rem;color:#e0c184;margin-bottom:8px">كلمة السر</label>
+      <input id="code" name="code" type="text" dir="ltr" placeholder="SEIAM----"
+             style="width:100%;padding:14px 16px;border-radius:12px;border:1px solid rgba(224,193,132,.45);background:rgba(255,255,255,.06);color:#fff;font-size:1.05rem;font-family:inherit">
+      <button type="submit" class="btn btn--gold btn--wide" style="margin-top:14px">افتح التحميل</button>
+    </form>
+    <p id="msg" role="status" aria-live="polite" style="margin-top:16px;font-weight:700;min-height:1.4em"></p>
+    <div id="ready" hidden style="margin-top:8px;padding:20px;border:1px solid rgba(224,193,132,.45);border-radius:16px;background:rgba(255,255,255,.04)">
+      <p style="margin:0 0 14px;color:#dbe3ec;font-size:.95rem">كلمة السر صح. الملف مضغوط، وجواه 50 ملف إكسل بأسمائهم العربية.</p>
+      <a id="dl" class="btn btn--gold btn--wide" href="#" download>نزّل الـ50 ملف (11 ميجا)</a>
+      <p style="margin:12px 0 0;font-size:.85rem;color:#9fb0c2">لو التحميل مبدأش، اضغط الزرار تاني.</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+      <div class="social">
+        <a class="social-link" href="https://www.facebook.com/ala.lamy.ahmd.syam" target="_blank" rel="noopener" aria-label="فيسبوك" title="فيسبوك">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5 3.66 9.15 8.44 9.94v-7.03H7.9v-2.9h2.54V9.85c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33V22c4.78-.79 8.45-4.94 8.45-9.94z"/></svg>
+        </a>
+        <a class="social-link" href="https://www.instagram.com/ahmed__seiam" target="_blank" rel="noopener" aria-label="إنستجرام" title="إنستجرام">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.6 1.5h8.8A6.1 6.1 0 0 1 22.5 7.6v8.8a6.1 6.1 0 0 1-6.1 6.1H7.6a6.1 6.1 0 0 1-6.1-6.1V7.6A6.1 6.1 0 0 1 7.6 1.5zm0 2.1a4 4 0 0 0-4 4v8.8a4 4 0 0 0 4 4h8.8a4 4 0 0 0 4-4V7.6a4 4 0 0 0-4-4z"/><path d="M12 6.9a5.1 5.1 0 1 1 0 10.2 5.1 5.1 0 0 1 0-10.2zm0 2.1a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/><circle cx="17.4" cy="6.6" r="1.2"/></svg>
+        </a>
+      </div>
+    <span>© 2026 وكالة صيام · العاشر من رمضان، الحي ١٢، كومبوند السلام</span>
+    <span><a href="tel:+201066328154" class="num" dir="ltr">01066328154</a> · <a href="mailto:Aseiam614@gmail.com">Aseiam614@gmail.com</a></span>
+  </div>
+</footer>
+<script>
+(function () {
+  var CODE = "SEIAM2026";     /* كلمة السر: المكان الوحيد */
+  var BASE = "d/" + "2bb1b04a4d7882c926cfae02";  /* فولدر التحميل */
+  var form = document.getElementById("gate");
+  var input = document.getElementById("code");
+  var msg = document.getElementById("msg");
+  var ready = document.getElementById("ready");
+  var dl = document.getElementById("dl");
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var v = (input.value || "").trim().toUpperCase();
+    ready.hidden = true;
+    dl.setAttribute("href", "#");
+    if (v !== CODE) {
+      msg.style.color = "#ffb4a2";
+      msg.textContent = "كلمة السر غلط. اتأكد منها في رسالة الواتساب واكتبها تاني.";
+      return;
+    }
+    msg.style.color = "#c8e6c9";
+    msg.textContent = "تمام، التحميل جاهز تحت.";
+    fetch(BASE + "/path.json", { cache: "no-store" })
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        dl.setAttribute("href", BASE + "/" + j.file);
+        ready.hidden = false;
+        dl.focus();
+      })
+      .catch(function () {
+        msg.style.color = "#ffb4a2";
+        msg.textContent = "حصلت مشكلة في فتح التحميل. جرّب تاني أو ابعتلنا على واتساب.";
+      });
+  });
+})();
+</script>
+</body>
+</html>

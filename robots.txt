@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /download.html
+Disallow: /d/
+Disallow: /v/
+
+Sitemap: https://seiamagency.github.io/seiamagency/sitemap.xml
